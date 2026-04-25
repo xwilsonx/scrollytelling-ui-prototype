@@ -1,0 +1,6 @@
+{
+  "name": "ScrollyTelling UI Prototype",
+  "description": "A standalone frontend application showcasing Apple-style scroll-linked animations using Framer Motion, complete with an offline image management system using IndexedDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
